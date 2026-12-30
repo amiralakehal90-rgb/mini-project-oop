@@ -1,4 +1,4 @@
-package mobileNetworkSimulator;
+package telecom.model;
 
 public class Phone implements Locatable {
 

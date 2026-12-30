@@ -1,5 +1,4 @@
-package mobileNetworkSimulator;
-
+package telecom.model;
 
 public class Call {
 
